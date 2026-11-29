@@ -1,0 +1,2 @@
+# Required only for the Gamepad / Joystick source.
+pygame-ce==2.5.8

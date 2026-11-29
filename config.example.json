@@ -1,0 +1,18 @@
+{
+  "destination_ip": "192.168.0.101",
+  "destination_port": 10020,
+  "telemetry_url": "http://127.0.0.1:25555/api/ets2/telemetry",
+  "send_hz": 60,
+  "poll_hz": 60,
+  "stale_ms": 250,
+  "unchanged_ms": 1000,
+  "label_scale": 127,
+  "source": "gameSteer",
+  "minimum": -1,
+  "center": 0,
+  "maximum": 1,
+  "invert": true,
+  "gamepad_axis": 0,
+  "debug": false,
+  "always_on_top": false
+}
